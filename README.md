@@ -478,8 +478,8 @@ Based on gaps and patterns observed in the current codebase:
 
 | Field | Value |
 |-------|-------|
-| **Name** | [Sultan-masarwah] |
-| **Email** | sultanmadhat25@gmail.com] |
+| **Name** | Sultan-masarwah |
+| **Email** | sultanmadhat25@gmail.com |
 | **LinkedIn** | [Sultan masarwah](www.linkedin.com/in/sultan-madhat-46819b384) |
 
 ---
