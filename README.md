@@ -471,33 +471,6 @@ Based on gaps and patterns observed in the current codebase:
 
 ---
 
-## License
-
-This project is released under the **MIT License**.
-
-```
-MIT License
-
-Copyright (c) 2026 [Author Name]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
 
 ---
 
@@ -505,44 +478,12 @@ SOFTWARE.
 
 | Field | Value |
 |-------|-------|
-| **Name** | [Your Name] |
-| **Email** | [your.email@example.com] |
-| **GitHub** | [@your-username](https://github.com/your-username) |
-| **LinkedIn** | [Your LinkedIn Profile](https://linkedin.com/in/your-profile) |
+| **Name** | [Sultan-masarwah] |
+| **Email** | sultanmadhat25@gmail.com] |
+| **LinkedIn** | [Sultan masarwah](www.linkedin.com/in/sultan-madhat-46819b384) |
 
 ---
 
-## Contributing
-
-Contributions are welcome. Please follow these guidelines:
-
-1. **Fork** the repository and create a feature branch from `main`
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-
-2. **Follow existing conventions**
-   - Java 11, single-package structure
-   - Extend `DrawerActivity` for new customer/worker screens
-   - Use Firestore listeners for data that should update in real time
-   - Match existing naming: `*Activity`, `*Adapter`, POJO models
-
-3. **Write meaningful commits**
-   ```
-   feat: add worker availability toggle
-   fix: prevent duplicate job requests on rapid tap
-   ```
-
-4. **Test your changes** on an emulator or physical device with a Firebase test project
-
-5. **Open a Pull Request** with:
-   - A clear description of the change
-   - Screenshots for UI changes
-   - Steps to verify the behavior
-
-6. **Do not commit** secrets, production `google-services.json` keys, or `local.properties`
-
----
 
 ## Acknowledgments
 
