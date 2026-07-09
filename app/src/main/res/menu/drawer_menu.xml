@@ -1,0 +1,65 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Both roles -->
+    <item
+        android:id="@+id/homePage"
+        android:title="Home"
+        android:icon="@android:drawable/ic_menu_compass"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Profile"
+        android:icon="@android:drawable/ic_menu_myplaces"/>
+
+
+
+    <!-- Customer only -->
+    <item
+        android:id="@+id/nav_browse_workers"
+        android:title="Browse Workers"
+        android:icon="@android:drawable/ic_menu_search"/>
+
+    <item
+        android:id="@+id/nav_my_requests"
+        android:title="My Requests"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+
+
+
+    <!-- Worker only -->
+    <item
+        android:id="@+id/nav_my_jobs"
+        android:title="My Jobs"
+        android:icon="@android:drawable/ic_menu_manage"/>
+
+    <item
+        android:id="@+id/nav_earnings"
+        android:title="Earnings"
+        android:icon="@android:drawable/ic_menu_sort_by_size"/>
+
+
+
+
+    <!-- Both roles -->
+    <item
+        android:id="@+id/nav_notifications"
+        android:title="Notifications"
+        android:icon="@android:drawable/ic_popup_reminder"
+        />
+
+    <item
+        android:id="@+id/nav_feedback"
+        android:title="Send Feedback"
+        android:icon="@android:drawable/ic_menu_send"/>
+
+    <item
+        android:id="@+id/nav_my_feedback"
+        android:title="My Feedback"
+        android:icon="@android:drawable/ic_menu_recent_history"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Logout"
+        android:icon="@android:drawable/ic_lock_power_off"/>
+
+</menu>

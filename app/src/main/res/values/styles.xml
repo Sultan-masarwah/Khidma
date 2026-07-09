@@ -1,0 +1,6 @@
+<resources>
+    <style name="NavItemText" parent="@android:style/TextAppearance">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

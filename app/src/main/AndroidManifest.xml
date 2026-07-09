@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KhidmaTest"
+        tools:targetApi="31">
+
+        <!-- Entry point -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.KhidmaTest">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Auth -->
+        <activity android:name=".RegisterActivity"       android:exported="false"/>
+
+        <!-- Shared (customer + worker) -->
+        <activity android:name=".MainActivity"            android:exported="false"/>
+        <activity android:name=".NotificationsActivity"   android:exported="false"/>
+        <activity android:name=".FeedbackActivity"        android:exported="false"/>
+        <activity android:name=".MyFeedbackActivity"      android:exported="false"/>
+
+        <!-- Customer -->
+        <activity android:name=".ProfileActivity"         android:exported="false"/>
+        <activity android:name=".WorkersActivity"         android:exported="false"/>
+        <activity android:name=".MyRequestsActivity"      android:exported="false"/>
+
+        <!-- Worker -->
+        <activity android:name=".WorkerProfileActivity"   android:exported="false"/>
+        <activity android:name=".MyJobsActivity"          android:exported="false"/>
+        <activity android:name=".WorkerEarningsActivity"  android:exported="false"/>
+
+        <!-- Admin -->
+        <activity android:name=".AdminActivity"           android:exported="false"/>
+        <activity android:name=".AdminUsersActivity"      android:exported="false"/>
+        <activity android:name=".AdminJobsActivity"       android:exported="false"/>
+        <activity android:name=".AdminFeedbackActivity"   android:exported="false"/>
+
+    </application>
+
+</manifest>

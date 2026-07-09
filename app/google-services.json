@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773447772712",
+    "project_id": "khidmatest-7f272",
+    "storage_bucket": "khidmatest-7f272.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773447772712:android:738e1f93761cb7bf6aa31d",
+        "android_client_info": {
+          "package_name": "com.example.khidmatest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOfJLl7g-74HfUznMSk4FcEWDoBeami9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
